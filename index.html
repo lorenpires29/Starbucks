@@ -1,0 +1,182 @@
+<!DOCTYPE html> <!-- USANDO A VERSÃO MAIS NOVA DO HTML -->
+
+<!-- language - idioma / lingua -->
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.botpress.cloud/webchat/v3.3/inject.js"></script>
+    <script src="https://files.bpcontent.cloud/2025/09/11/19/20250911190621-JM96R9IU.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href='img/logo.png'>
+    <title>StarBacks</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <meta name="description" content="Página dedicada ao universo Starbucks com receitas, novidades e experiências únicas.">
+</head>
+
+<body>
+    <section class="hero" id="home">
+        <div class="circulo"></div>
+        <header class="header">
+            <img src="img/logo.png" alt="logo starbucks" class="logo">
+
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#contato">Contato</a>
+            </nav>
+        </header>
+
+        <div class="caixa-conteudo">
+
+            <div class="caixa-textos">
+
+                <h2>It's not just Coffee It's <span class="texto-starbucks">Starbucks</span> </h2>
+                <p class="paragrafo">Seja bem-vindo a nossa Página! Aqui, você encontrará uma variedade de vídeos relacionados à Starbucks, desde receitas de bebidas deliciosas até dicas de como aproveitar ao máximo sua experiência na Starbucks. Inscreva-se no nosso canal para não perder nenhuma novidade e fique por dentro de tudo o que acontece no mundo da Starbucks!
+                </p>
+                <button onclick="window.location.href='#sobre'">Saiba mais</button>
+            </div>
+
+            <div class="caixa-imagem">
+                <img src="img/img1.png" alt="copo starbucks" class="imagem-copo">
+            </div>
+
+        </div>
+
+
+        <div class="caixa-menu">
+            <img src="img/thumb1.png" alt="copo botão" class="botao-menu" onclick="trocaImagem('img/img1.png'); trocaFundo('#017143')">
+            <img src="img/thumb2.png" alt="copo botão" class="botao-menu" onclick="trocaImagem('img/img2.png'); trocaFundo('#eb7495')">
+            <img src="img/thumb3.png" alt="copo botão" class="botao-menu" onclick="trocaImagem('img/img3.png'); trocaFundo('#d752b1')">
+        </div>
+    </section>
+
+    <section class="produtos">
+        <h3>Nossos Favoritos</h3>
+
+        <div class="cards">
+            <div class="card">
+                <img src="img/thumb1.png">
+                <h4>Matcha Latte</h4>
+            </div>
+
+            <div class="card">
+                <img src="img/thumb2.png">
+                <h4>Pink Drink</h4>
+            </div>
+
+            <div class="card">
+                <img src="img/thumb3.png">
+                <h4>Frappuccino</h4>
+            </div>
+        </div>
+    </section>
+    
+    <section class="sobre" id="sobre">
+        <div class="sobre-container">
+
+            <div class="sobre-texto">
+                <h2>Sobre Nós</h2>
+                <p class="sobre-destaque">
+                    Não servimos apenas café. Criamos experiências.
+                </p>
+
+                <p>
+                    Inspirados na tradição internacional do café premium,
+                    buscamos oferecer bebidas especiais, ambiente sofisticado
+                    e atendimento memorável.
+                </p>
+
+                <div class="sobre-cards">
+                    <div class="sobre-card">
+                        <h4>☕ Qualidade</h4>
+                        <p>Selecionamos grãos e ingredientes de alto padrão.</p>
+                    </div>
+
+                    <div class="sobre-card">
+                        <h4>🌿 Ambiente</h4>
+                        <p>Espaço pensado para conforto e produtividade.</p>
+                    </div>
+
+                    <div class="sobre-card">
+                        <h4>✨ Experiência</h4>
+                        <p>Cada detalhe é pensado para surpreender.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sobre-imagem">
+                <img src="img/img1.png" alt="Café Premium">
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contato" id="contato">
+        <div class="contato-container">
+
+            <div class="contato-info">
+                <h2>Fale Conosco</h2>
+                <p>
+                    Quer saber mais sobre nossos produtos ou fazer uma parceria?
+                    Envie sua mensagem.
+                </p>
+
+                <div class="info-item">
+                    <strong>Email:</strong>
+                    <p>contato@starbacks.com</p>
+                </div>
+
+                <div class="info-item">
+                    <strong>Telefone:</strong>
+                    <p>+55 11 99999-9999</p>
+                </div>
+            </div>
+
+            <form class="contato-form">
+                <input type="text" placeholder="Seu nome" required>
+                <input type="email" placeholder="Seu email" required>
+                <textarea placeholder="Sua mensagem" required></textarea>
+                <button type="submit">Enviar mensagem</button>
+            </form>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h3>StarBacks</h3>
+                <p>Experiência premium em cada gole.</p>
+            </div>
+
+            <div class="footer-social">
+                <h4>Redes Sociais</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 StarBacks. Todos os direitos reservados a Loren Pires.</p>
+        </div>
+    </footer>
+
+</body>
+<script src="scripts.js"></script>
+
+</html>
